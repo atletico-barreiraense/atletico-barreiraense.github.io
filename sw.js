@@ -1,6 +1,6 @@
 // Guarda só os arquivos desta tela inicial. Os três sites têm seus próprios service workers.
-const CACHE = 'atletico-inicio-v3';
-const ARQUIVOS = ['./', './index.html', './manifest.webmanifest', './favicon.png', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const CACHE = 'atletico-inicio-v4';
+const ARQUIVOS = ['./', './index.html', './manifest.webmanifest', './favicon.png', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './escudo.webp'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting()));
 });
