@@ -1,4 +1,4 @@
-// Guarda só os arquivos desta tela inicial. Os três sites têm seus próprios service workers.
+// Guarda só os arquivos desta tela inicial. Os outros sites têm seus próprios service workers.
 const CACHE = 'atletico-inicio-v4';
 const ARQUIVOS = ['./', './index.html', './manifest.webmanifest', './favicon.png', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './escudo.webp'];
 self.addEventListener('install', e => {
@@ -12,7 +12,7 @@ self.addEventListener('fetch', e => {
   const escopo = new URL(self.registration.scope);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
   const caminho = url.pathname.slice(escopo.pathname.length);
-  // Só responde pelos arquivos da tela inicial; deixa os três sites em paz.
+  // Só responde pelos arquivos da tela inicial; deixa os outros sites em paz.
   if (caminho.includes('/')) return;
   e.respondWith(
     fetch(e.request).then(r => {
