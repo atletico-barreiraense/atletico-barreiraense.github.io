@@ -1,7 +1,7 @@
 {
   "name": "Atlético Barreiraense",
   "short_name": "Atlético",
-  "description": "Escalações, campeonatos, votações e jogo do Atlético Barreiraense num só lugar",
+  "description": "Escalações, campeonatos, votações e jogos do Atlético Barreiraense num só lugar",
   "id": "./",
   "start_url": "./",
   "scope": "./",
@@ -18,6 +18,7 @@
     {"name": "Montar escalação", "url": "/Montador-de-Escalacoes-do-Atletico-Barreiraense/"},
     {"name": "Campeonatos", "url": "/Gerenciador-de-Campeonatos/"},
     {"name": "Votações", "url": "/votacoes-atletico-barreiraense/"},
-    {"name": "Trilha das Capivaras", "url": "/Trilha-das-Capivaras/"}
+    {"name": "Trilha das Capivaras", "url": "/Trilha-das-Capivaras/"},
+    {"name": "Quebra Espiral", "url": "/quebra-espiral/"}
   ]
 }
